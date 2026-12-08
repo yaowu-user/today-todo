@@ -1,0 +1,21 @@
+# ---- 签名密钥：绝不入库 ----
+*.keystore
+*.jks
+tools/todo.keystore
+
+# ---- 打包中间产物 ----
+out/
+build/
+app/
+*.apk.idsig
+
+# ---- 编辑器 / 系统 ----
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# ---- WorkBuddy 设计稿索引 ----
+.wbapp_*.genie
+.workbuddy*/
